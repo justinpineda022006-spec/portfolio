@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Justin D. Pineda | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="logo" href="#home" aria-label="Portfolio home">P</a>
+
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#book">Book</a>
+        <a href="#blossom">Blossom</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-content">
+          <p class="eyebrow">Frontend Developer</p>
+          <h1>Hi, I am Justin D. Pineda. I build clean and responsive web experiences.</h1>
+          <p class="hero-text">
+            I create fast, accessible, and polished websites using HTML, CSS, and JavaScript.
+            This portfolio is ready for your own details, projects, and contact links.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#projects">View Projects</a>
+            <a class="button secondary" href="#contact">Contact Me</a>
+          </div>
+        </div>
+        <div class="hero-panel" aria-label="Profile summary">
+          <img class="profile-photo" src="assets/profile-photo.png" alt="Justin D. Pineda" />
+          <div>
+            <p class="panel-label">Available for</p>
+            <h2>Web design, landing pages, and portfolio sites</h2>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about" id="about">
+        <div class="section-heading">
+          <p class="eyebrow">About</p>
+          <h2>A short introduction</h2>
+        </div>
+        <p>
+          I am a web developer focused on building thoughtful digital products. I enjoy turning
+          ideas into simple, useful interfaces that work well on phones, tablets, and desktops.
+        </p>
+      </section>
+
+      <section class="section book-section" id="book">
+        <div class="section-heading">
+          <p class="eyebrow">Portfolio Book</p>
+          <h2>Open my story</h2>
+        </div>
+        <div class="book-stage">
+          <button class="portfolio-book" type="button" aria-expanded="false" aria-label="Open portfolio book">
+            <span class="book-cover">
+              <span class="book-cover-content">
+                <span class="book-kicker">Justin D. Pineda</span>
+                <span class="book-title">Portfolio</span>
+                <span class="book-mark">P</span>
+              </span>
+            </span>
+            <span class="book-pages" aria-hidden="true">
+              <span class="book-page left-page">
+                <span class="page-label">About</span>
+                <strong>Frontend Developer</strong>
+                <span>I build responsive websites with clean layouts, soft colors, and simple interactions.</span>
+              </span>
+              <span class="book-page right-page">
+                <span class="page-label">Highlights</span>
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+                <span>Responsive Design</span>
+              </span>
+            </span>
+          </button>
+          <p class="book-hint">Click the book to open or close it.</p>
+        </div>
+      </section>
+
+      <section class="section blossom" id="blossom">
+        <div class="section-heading">
+          <p class="eyebrow">Cherry Blossom</p>
+          <h2>Soft colors for a fresh portfolio style</h2>
+        </div>
+        <img
+          class="blossom-photo"
+          src="https://images.rawpixel.com/image_social_landscape/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL2ZyY2hlcnJ5X2Jsb3Nzb21zX2NoZXJyeV9mbG93ZXJzXzEtaW1hZ2Uta3liYnVmc24uanBn.jpg"
+          alt="Pink cherry blossoms against a bright sky"
+        />
+      </section>
+
+      <section class="section" id="skills">
+        <div class="section-heading">
+          <p class="eyebrow">Skills</p>
+          <h2>Tools I use</h2>
+        </div>
+        <div class="skills-grid">
+          <span>HTML5</span>
+          <span>CSS3</span>
+          <span>JavaScript</span>
+          <span>Responsive Design</span>
+          <span>Git</span>
+          <span>UI Design</span>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="section-heading">
+          <p class="eyebrow">Projects</p>
+          <h2>Selected work</h2>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card">
+            <img
+              class="project-image"
+              src="https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&w=900&q=80"
+              alt="Notebook planner with a pen"
+            />
+            <div class="project-body">
+              <h3>Simple Calculator</h3>
+              <p>A JavaScript calculator with clean buttons, basic math functions, and a responsive layout.</p>
+              <a href="#" aria-label="View Simple Calculator project">View project</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <img
+              class="project-image"
+              src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80"
+              alt="Laptop showing a web project"
+            />
+            <div class="project-body">
+              <h3>To-Do List App</h3>
+              <p>A beginner JavaScript app for adding, checking, and deleting daily student tasks.</p>
+              <a href="#" aria-label="View To-Do List App project">View project</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <img
+              class="project-image"
+              src="assets/profile-photo.png"
+              alt="Justin D. Pineda sitting near a scenic ocean view"
+            />
+            <div class="project-body">
+              <h3>Login Form Design</h3>
+              <p>A polished sign-in page concept with soft colors, form fields, and mobile-friendly spacing.</p>
+              <a href="#" aria-label="View Login Form Design project">View project</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact">
+        <div class="section-heading">
+          <p class="eyebrow">Contact</p>
+          <h2>Let us build something</h2>
+        </div>
+        <form class="contact-form">
+          <label>
+            Name
+            <input type="text" name="name" placeholder="Your name" required />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" placeholder="you@example.com" required />
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="5" placeholder="Tell me about your project" required></textarea>
+          </label>
+          <button class="button primary" type="submit">Send Message</button>
+          <p class="form-status" role="status"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; <span id="year"></span> Justin D. Pineda. All rights reserved.</p>
+      <a href="#home">Back to top</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
